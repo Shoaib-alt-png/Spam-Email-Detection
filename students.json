@@ -1,0 +1,14 @@
+{
+    "students": [
+        {
+            "name": "Shoaib",
+            "age": 23,
+            "course": "CSE"
+        },
+        {
+            "name": "Shoaib",
+            "age": 23,
+            "course": "CSE"
+        }
+    ]
+}

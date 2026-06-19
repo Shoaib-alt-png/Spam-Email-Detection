@@ -1,0 +1,12 @@
+[
+    {
+        "name": "Shoaib",
+        "age": 23,
+        "course": "CSE"
+    },
+    {
+        "name": "Tsarukyan",
+        "age": 28,
+        "course": "AI"
+    }
+]
